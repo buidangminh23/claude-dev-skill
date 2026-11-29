@@ -132,6 +132,12 @@
       "sha256": "b15350b5ef5c5a39f5544c294b4083c0cdcad114019646cad9b83927f3a0ae8e",
       "distilled": "b15350b5ef5c5a39f5544c294b4083c0cdcad114019646cad9b83927f3a0ae8e"
     },
+    "the-work-after-you-open-a-pr": {
+      "date": "2026-11-24",
+      "title": "A practical guide to shipping with Claude Code",
+      "sha256": "46da53cf974cd505e846f1e8ce87b0be41be5dd2ef26731a7f631e7ec06babdc",
+      "distilled": null
+    },
     "using-claude-code-the-unreasonable-effectiveness-of-html": {
       "date": "2026-05-20",
       "title": "Using Claude Code: The unreasonable effectiveness of HTML",
@@ -152,8 +158,8 @@
     }
   },
   "etags": {
-    "page:mods": "W/\"f04705dcc1a31190a5de92583939058d\"",
-    "page:terms": "W/\"223243cabc308574c84c28f405e2e2d7\"",
+    "page:mods": "W/\"de0ba75fa67cf8c8690d402961f8b21e\"",
+    "page:terms": "W/\"5bd60cbd773d24739ed327ff714fd33b\"",
     "post:a-harness-for-every-task-dynamic-workflows-in-claude-code": "W/\"9195fc62ee6b6a34699c59412950db00\"",
     "post:automating-eval-design-and-hillclimbing": "W/\"3ba09f307851d9527f8a17f347566519\"",
     "post:building-effective-agent-automations": "W/\"1c33da53e0bf31f8ae95bfa4595cc77b\"",
@@ -171,6 +177,7 @@
     "post:solving-code-review-at-anthropic": "W/\"87d2f8ded9da11e592ae2f50d190b5c1\"",
     "post:spending-your-effort": "W/\"cf514f637506da81e28d7be46ee4c9ed\"",
     "post:the-new-rules-of-context-engineering-for-claude-5-generation-models": "W/\"f0ad2bd79d0fc73b8b3f30da146f19ed\"",
+    "post:the-work-after-you-open-a-pr": "W/\"092eabdfba5288d380da33b8327be64b\"",
     "post:using-claude-code-the-unreasonable-effectiveness-of-html": "W/\"586a9c98cf718144ec61583cfb25ce16\"",
     "post:what-a-task-costs-on-opus-5-5": "W/\"3bc88ffcd25a8b0312133550e3bf7027\"",
     "post:which-claude-model-should-you-build-with": "W/\"804c58bff365ca90fa33a84b04587d96\""
