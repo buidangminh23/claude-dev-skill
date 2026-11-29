@@ -58,7 +58,7 @@
       "date": "2026-11-17",
       "title": "Using a \"chaos loop\" to harden the Claude Docs launch: 60 server errors across billions of requests",
       "sha256": "ea338301a525906d5d4a5e5c8e05f065e6c1d5a5ea26781f2ed6036a45208c46",
-      "distilled": "674a2ea6c4df4c427a9d2f41ae5185f86d70c26a780a14983964606570efb279"
+      "distilled": "ea338301a525906d5d4a5e5c8e05f065e6c1d5a5ea26781f2ed6036a45208c46"
     },
     "claude-code-in-the-cloud": {
       "date": "2026-10-06",
@@ -82,7 +82,7 @@
       "date": "2026-11-16",
       "title": "How the Claude Code team thinks about verification",
       "sha256": "42ae3c0ad7b651d1e497fec5c67242011bea0aa26a58e7730cf2dc94d99c3bd4",
-      "distilled": "fdfcc7edb39062bbf0fe67815a03c0094d4162c3ef64aee6975bb62a54c764ee"
+      "distilled": "42ae3c0ad7b651d1e497fec5c67242011bea0aa26a58e7730cf2dc94d99c3bd4"
     },
     "how-we-made-claude-ai-faster": {
       "date": "2026-09-23",
@@ -136,7 +136,7 @@
       "date": "2026-11-24",
       "title": "A practical guide to shipping with Claude Code",
       "sha256": "46da53cf974cd505e846f1e8ce87b0be41be5dd2ef26731a7f631e7ec06babdc",
-      "distilled": null
+      "distilled": "46da53cf974cd505e846f1e8ce87b0be41be5dd2ef26731a7f631e7ec06babdc"
     },
     "using-claude-code-the-unreasonable-effectiveness-of-html": {
       "date": "2026-05-20",
