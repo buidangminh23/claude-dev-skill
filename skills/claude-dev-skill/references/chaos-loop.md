@@ -13,12 +13,14 @@ Sources: [Using a "chaos loop" to harden the Claude Docs launch: 60 server error
 
 ### Reported results (2026-11-17)
 - Claude Docs shipped on September 16, 2026: over 4.6 million docs by September 22, 60 server errors over 2 billion requests, no rollback, about 50 memory-optimized pods, 629 prod rollouts in September.
+- The first million docs arrived in about 30 hours.
 - Seven of ten rehearsed failures occurred in prod; fixes sat behind runtime flags. The author used an internal model roughly comparable to Claude Fable 5.2.
 
 ### Shape of the loop
 - A Claude Code session acts as coordinator: choose a scenario, run the harness, read telemetry, propose a fix, ship to staging, repeat. Most work went to subagents (about 11 at once in the busiest week, 30 at peak); the post says one agent also works if token burn is high.
 - Staging mirrored production with over a million synthetic docs a day, plus paranoid scenarios: 10M creations in a day, 22,000 simultaneous reconnects, a hot doc with hundreds of viewers, a server killed mid-load, a stalled database.
 - Each pass saturates one feature, reads telemetry through an observability MCP server, and returns a short menu of options with a recommendation. Reversible fixes are deployed to staging and retested.
+- The harness began September 4, about two weeks before launch. The coordinator also asked other infrastructure teams' agents, through a Slack MCP, about scaling pitfalls they had already hit.
 - Name beforehand the decisions that need approval (schema, key layout, storage format): Claude stops there with options and a recommendation.
 - State invariants up front: docs open almost instantly, and an acknowledged edit must survive. They held across many compactions.
 

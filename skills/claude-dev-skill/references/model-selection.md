@@ -74,12 +74,7 @@ API list prices per million tokens, 2026-11-09; confirm in the docs.
 - Mythos 5.2 is available only through verification programs.
 
 ## Pitfalls
-- Picking Sonnet only because a spec exists.
-- Going beyond `high` before testing a larger model.
-- Using effort to cover for a missing check.
-- Changing model mid-conversation with no compaction.
-- Sending forced tool choice, disabled thinking or edited history to models that refuse them.
-- Deciding from average tasks or one run.
+- Picking Sonnet only because a spec exists; going beyond `high` before testing a larger model; effort covering a missing check; switching model mid-conversation with no compaction; sending forced tool choice, disabled thinking or edited history to models that refuse them; deciding from averages or one run.
 
 ## See also
 - [models-and-cost.md](models-and-cost.md), [effort.md](effort.md), [prompt-caching.md](prompt-caching.md), [workflows.md](workflows.md), [evals.md](evals.md)

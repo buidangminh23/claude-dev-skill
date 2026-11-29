@@ -52,18 +52,8 @@ Sources: [Seeing like an agent: how we design tools in Claude Code](https://clau
 - A goal reminder every 5 turns: the TodoWrite-era scaffold that later models outgrew (same post, 2026-04-10).
 
 ## Pitfalls
-- One tool doing two jobs whose outputs can contradict each other.
-- A custom text format standing in for structured output.
-- Reminders or checklists kept after the model stopped needing them.
-- Pre-retrieved context in place of letting the model search.
-- Rarely needed reference material parked in the system prompt.
-- A new tool for every new need; each extra tool is one more choice for the model.
-- Pointing the model straight at large docs, so it drags big chunks into the main context.
-- Shipping a tool without checking, in the model's outputs, that it calls the tool and calls it well.
+- One tool doing two jobs with contradictory outputs; a custom text format instead of structured output; reminders kept after the model outgrew them; pre-retrieved context instead of search; rare reference material in the system prompt; a new tool for every need; large docs pulled into the main context; shipping a tool without checking the model uses it well.
 
 ## See also
-- [context-engineering.md](context-engineering.md): expressive tool interfaces instead of examples, deferred tool loading, and tool instructions kept in tool descriptions.
-- [prompt-caching.md](prompt-caching.md): why the tool set should stay fixed within a session, and modes modeled as tools.
-- [skills.md](skills.md): skills as the main vehicle for progressive disclosure.
+- [context-engineering.md](context-engineering.md), [prompt-caching.md](prompt-caching.md), [skills.md](skills.md).
 - API references the post links: [tool use overview](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview), [bash tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/bash-tool), [code execution tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool).
-- If your agent has the built-in `claude-api` skill, its agent-design material covers bash versus dedicated tools and keeping the fixed context small with tool search and skills.

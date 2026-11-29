@@ -65,11 +65,5 @@ Sources: [The new rules of context engineering for Claude 5 generation models](h
 - Handing over a prose description or a screenshot of a design where an HTML mockup would serve better.
 
 ## See also
-- [skills.md](skills.md): writing the skills that take over material moved out of CLAUDE.md.
-- [tool-design.md](tool-design.md): tool interfaces and progressive disclosure from the tool designer's side.
-- [prompt-caching.md](prompt-caching.md): ordering and stabilizing the assembled context.
-- [workflows.md](workflows.md): dynamic workflows, where verifier agents can apply rubrics.
-- [html-outputs.md](html-outputs.md): HTML artifacts, which the post recommends as references.
-- If your agent has the built-in `claude-api` skill, its prompt-audit material reviews CLAUDE.md, rules files, SKILL.md and tool descriptions for many of the same problems, such as over-specified steps, over-reliance on examples, and repeated or contradictory instructions.
-- If your agent has the built-in `skill-creator` skill, it covers progressive disclosure inside a skill folder.
-- If your agent has the built-in `workflow-authoring` skill, it covers the verifier agents and judge panels that apply rubrics like these.
+- [skills.md](skills.md), [tool-design.md](tool-design.md), [prompt-caching.md](prompt-caching.md), [workflows.md](workflows.md), [html-outputs.md](html-outputs.md).
+- Built-in `claude-api` prompt-audit reviews CLAUDE.md, rules, SKILL.md and tool descriptions for similar problems; `skill-creator` covers progressive disclosure; `workflow-authoring` covers rubric verifiers.

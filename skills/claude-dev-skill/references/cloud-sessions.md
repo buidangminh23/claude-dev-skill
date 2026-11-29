@@ -51,7 +51,7 @@ Sources: [Claude Code in the cloud: a field guide to cloud sessions](https://cla
 - Environment variables are visible to everyone using the environment, so keep secrets out. On Pro and Max, environment API credentials attach keys to requests for named hosts outside the VM.
 - Document how to run integration tests in `CLAUDE.md`; the session cannot read your personal config.
 - Long test loops are cheap inside a single command. Per the post, a command waits 2 minutes by default (10 maximum) before moving to the background, where it may run up to 30 more; the variables `BASH_DEFAULT_TIMEOUT_MS` and `BASH_MAX_TIMEOUT_MS` adjust those limits. See [cloud environments](https://code.claude.com/docs/en/cloud-environments).
-- Sizing for big repositories: roughly 4 vCPUs, 16 GB memory, 30 GB disk. Do heavy installs once in the setup script.
+- Big repositories: roughly 4 vCPUs, 16 GB memory, 30 GB disk; install once in the setup script.
 
 ### Connect GitHub
 - Two separate permissions are involved: signing in with GitHub (who you are) and installing the Claude GitHub App on the account or organization that owns the repositories (which private repositories are visible). Public repositories need only the first.
@@ -60,20 +60,14 @@ Sources: [Claude Code in the cloud: a field guide to cloud sessions](https://cla
 - Terminal path: `/web-setup` sends your `gh` token to your Claude account. Sessions then reach whatever that token can, without the App. On Team and Enterprise, an owner enables Quick setup first.
 - One-off path: `claude --cloud` in a repository with no GitHub remote uploads a bundle instead of cloning; pushing back requires push access through your GitHub connection.
 - Missing private repository: usually the App is not installed on the owning account or organization, or its repository access excludes it.
-- Missing organization repositories right after connecting: SAML single sign-on authorization was skipped; authorize each organization, then reconnect.
-- "Must be an owner" error: a pending App permission request, an IP allow list or SAML blocked the membership check; an owner resolves it in the organization's settings.
-- Every session fails to authenticate: the Claude organization uses IP allowlisting, and support has to exempt Anthropic-hosted services.
+- Organization repositories missing after connecting: SAML authorization was skipped; authorize each organization, then reconnect.
+- "Must be an owner": a pending App request, IP allow list or SAML blocked the check; an owner resolves it. Every session failing to authenticate: IP allowlisting needs support to exempt Anthropic-hosted services.
 - More: [troubleshooting](https://code.claude.com/docs/en/claude-code-on-the-web#troubleshooting).
 
 ## Pitfalls
-- Starting a cloud session before pushing, then wondering why recent commits are missing.
-- Vague tasks with no proof command, so the session hands back unverified changes.
-- Parallel tasks that overlap in the same files, or that depend on each other's results.
-- Leaving important work uncommitted in a long session whose VM may be reclaimed.
-- Putting secrets in shared environment variables, or opening network access wider than the task needs.
-- Assuming GitLab or Bitbucket repositories can be pushed to: a bundle upload works, pushing back does not. GitHub Enterprise Server is supported on Team and Enterprise.
-- Assuming cloud sessions work with a Console API key or a third-party provider; they need a claude.ai account.
-- Relying on personal skills, MCP servers or commands that live only in `~/.claude`; commit them under `.claude/`, add project MCP servers to `.mcp.json`, and note commands in `CLAUDE.md`.
+- Starting before pushing (recent commits missing); no proof command; overlapping or dependent parallel tasks; important work left uncommitted in a long session; secrets in shared variables or overly open network access.
+- GitLab and Bitbucket take a bundle upload but no push back; GitHub Enterprise Server works on Team and Enterprise. Cloud sessions need a claude.ai account, not a Console key or third-party provider.
+- Personal skills, MCP servers or commands living only in `~/.claude`: commit them under `.claude/`, put project MCP servers in `.mcp.json`, note commands in `CLAUDE.md`.
 
 ## See also
 - [long-runs.md](long-runs.md), [workflows.md](workflows.md), [skills.md](skills.md)

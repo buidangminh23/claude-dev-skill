@@ -62,16 +62,8 @@ Sources: [Building effective agent automations](https://claude.dev/blog/building
 6. Least-privilege access plus a per-run cap.
 
 ## Pitfalls
-- Fixed look-back windows, which duplicate or miss items.
-- Treating an empty result as a quiet day without checking that the source was reachable.
-- Writing the ledger before the destination confirms the post.
-- Hedged statuses ("may still be waiting") in the brief.
-- Computing dates in the server's time zone.
-- A preferences copy inside the prompt, or a preferences store the agent can write.
-- A spending cap so low that runs pause silently.
-- Giving one broad token to every source.
-- Treating the template as finished: customize sources, destination and preferences.
+- Fixed look-back windows; an empty result taken as a quiet day without checking the source; the ledger written before the destination confirms the post; hedged statuses in the brief; dates in server time.
+- Preferences copied into the prompt or writable by the agent; a spending cap so low runs pause silently; one broad token for every source; an uncustomized template.
 
 ## See also
-- [long-runs.md](long-runs.md), [cloud-sessions.md](cloud-sessions.md), [tool-design.md](tool-design.md)
-- If your agent has the built-in `claude-api` skill, it can walk through the managed-agents setup the post describes.
+- [long-runs.md](long-runs.md), [cloud-sessions.md](cloud-sessions.md), [tool-design.md](tool-design.md); built-in `claude-api` skill for the managed-agents setup.

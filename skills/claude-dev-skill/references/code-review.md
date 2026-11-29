@@ -27,11 +27,10 @@ Sources: [How the Claude Code team does code review](https://claude.dev/blog/sol
 4. **Blocking automated checks.** Lint, type checks, cross-platform tests and a build. The PR template asks for how it was tested and how to undo it; Claude can draft the answers, yet whoever requested the change vouches for them.
 5. **Human approval scaled by risk** (next section).
 6. **Merge queue, flags, staged release.** The queue re-runs all checks against main with the change applied, so two separately green PRs cannot combine into a broken main. Ship new behavior behind a flag to internal users first, and use a `latest` channel ahead of `stable`.
-7. **Fast detection and rollback.** Flags switch off without deploying, an on-call rotates weekly, and incident reviews ask which earlier layer ought to have caught it. Spotting a bad merge still depends on people and dashboards; the team wants circuit breakers that tighten approvals when revert numbers climb, but has none yet.
+7. **Fast detection and rollback.** Flags switch off without deploying, an on-call rotates weekly, and incident reviews ask which earlier layer ought to have caught it. Spotting a bad merge still depends on people; circuit breakers that tighten approvals as reverts climb do not exist yet.
 
 ### Make AI findings trustworthy
-- Run several agents looking for bugs in parallel, then have a separate group vote on each finding; post it only if enough agree it is real. Drop findings that are purely style, diagnostics or cleanup. The team A/B tested these filters on its own PRs before keeping them.
-- Present findings as inline comments sorted by severity and tagged Important, Nit or Pre-existing, so an old bug is not blamed on the author.
+- Run several agents looking for bugs in parallel, then have a separate group vote on each finding; post it only if enough agree it is real. Drop findings that are purely style, diagnostics or cleanup.- Present findings as inline comments sorted by severity and tagged Important, Nit or Pre-existing, so an old bug is not blamed on the author.
 - Require every finding to be answered: fix it, or resolve the thread with a reason. An agent can pick up fixes overnight.
 - When the reviewer keeps flagging the same thing, fix the source: the skill, a lint rule, or an instruction file.
   - `CLAUDE.md`: stack, conventions, goals and non-goals. Every review loads it, so keep it short and link out. The reviewer also flags code that breaks it and edits that leave it stale.
@@ -61,7 +60,6 @@ Sources: [How the Claude Code team does code review](https://claude.dev/blog/sol
   - Flag the class of bug so every instance is fixed, not one line.
   - Never repeat a finding already posted.
   - Track rounds-to-pass next to recall. Reported result: PRs passing after one round went from 65% to 78%, PRs needing five or more rounds from 8.9% to 1.5%, mean reviews to pass from 2.08 to 1.32.
-- Run review agents nightly over existing code to find old bugs early.
 
 ### Where people stay in the loop
 - Whether to build something at all (direction, taste, scope), including changes from outside the owning team.
@@ -70,18 +68,14 @@ Sources: [How the Claude Code team does code review](https://claude.dev/blog/sol
 - Reading the evidence: test output, the command and its result, a screenshot, the reviewer's findings. If you cannot say what the checks would miss, ask for a real review instead of a quick approval.
 - Owning the outcome: a person is accountable for each shipped change, whoever typed it.
 
-### Share understanding another way
-- Do not rely on skimming trivial diffs. When someone needs to understand a part of the code, have Claude write an explainer for exactly that slice, or build a small visual artifact that teaches it the way that person learns.
-- Work in open channels so others can see work in progress and steer it. Suggest a different direction early in the thread, rather than blocking a finished PR.
-
-### "You land it, you own it"
-- The author of a small or medium change usually fixes what it breaks. This stays healthy when changes are small, everything is reversible in minutes, blast radius sets the checking bar, regressions surface fast through telemetry and internal use, and incident reviews examine the system rather than assign blame.
+### Share understanding and ownership
+- Have Claude write an explainer for the slice someone needs to understand, and steer in open channels early rather than blocking a finished PR.
+- The author of a small or medium change fixes what it breaks, which works while changes stay small and reversible in minutes and incident reviews examine the system, not people.
 
 ## Adoption checklist (from the post)
-- **Before the PR:** short `CLAUDE.md` listing runnable checks, hooks for formatters and linters, local `/code-review` and `/security-review` or a fresh-context subagent, and a `REVIEW.md` that absorbs repeated comments.
-- **Every PR:** required CI, a "Testing", "Risk" and "How to revert" template, an AI reviewer piloted on one repo first, all threads resolved before merge, capped rounds.
-- **Approval:** start strict and relax with evidence; person-only sign-off via CODEOWNERS for sensitive paths; dismiss approvals on new commits.
-- When a review misses something, ask what the model lacked and put the fix in `CLAUDE.md`, a skill or a new check.
+- **Before the PR:** short `CLAUDE.md` with runnable checks, formatter and linter hooks, local `/code-review`, and a `REVIEW.md` that absorbs repeated comments.
+- **Every PR:** required CI, a Testing/Risk/How-to-revert template, an AI reviewer piloted on one repo, threads resolved, capped rounds.
+- **Approval:** start strict, relax with evidence, dismiss approvals on new commits. For misses, fix `CLAUDE.md`, a skill or a check. See also [post-pr-follow-up.md](post-pr-follow-up.md).
 
 ## Pitfalls
 - Loosening approvals before you can see reverts and incidents; the post lists circuit breakers as still missing.

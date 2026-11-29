@@ -81,12 +81,8 @@ List prices from the posts (2026-09-25 and 2026-09-28); confirm in the [pricing 
 - Enterprise spend averages about $13 per developer per active day (90% under $30).
 
 ## Pitfalls
-- Carrying an effort level over from an older model.
-- Letting subagents inherit the main model's price, or moving code edits to a small model to save money.
-- Waiting for a third failure before escalating, or staying on the bigger model because `/model` persisted.
-- Breaking the cache mid-session, or compacting after a break instead of before.
-- Treating the 40% figure as a per-token cut, or judging a model from one task.
+- Carrying effort over from an older model; subagents inheriting the main model's price, or code edits moved to a small model; escalating only after a third failure or staying on the bigger model because `/model` persisted.
+- Breaking the cache mid-session, compacting after a break instead of before, reading 40% as a per-token cut, or judging a model from one task.
 
 ## See also
-- [effort.md](effort.md), [prompt-caching.md](prompt-caching.md), [long-runs.md](long-runs.md), [context-engineering.md](context-engineering.md), [workflows.md](workflows.md), [evals.md](evals.md)
-- If your agent has the built-in `claude-api` skill, use it for current prices and parameters and for its `migrate` and `prompt-audit` commands.
+- [effort.md](effort.md), [prompt-caching.md](prompt-caching.md), [long-runs.md](long-runs.md), [context-engineering.md](context-engineering.md), [workflows.md](workflows.md), [evals.md](evals.md); built-in `claude-api` skill for current prices.

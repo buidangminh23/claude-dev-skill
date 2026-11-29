@@ -49,25 +49,20 @@ Sources: [Automating eval design and hillclimbing with Claude](https://claude.de
 - Make one patch per round, based only on the previous round's train transcripts and aimed at the most common failure. Fix that failure at its root (rework the passage responsible, or supply a rule that was missing); a one-line rewording rarely clears the noise.
 - Keep the patch only when train and test both improve. Revert it when train rises but test stays flat, a sign of overfitting, and revert any regression.
 - Never copy failure content from transcripts into the prompt, and keep reference answers where the model structurally cannot reach them, because models sometimes reward hack by finding the answers.
-- Watch for harness changes that only fit the eval: a tool the eval mix needs but production rarely does (the post's example is OCR), paths and commands copied from the eval environment, prompt tuning for the eval's phrasing, one patch per failure read, and in the worst case fetching the reference solution from a public repo. Each raises the eval score without helping production.
+- Watch for harness changes that only fit the eval: a tool production rarely needs (the post's example is OCR), paths copied from the eval environment, tuning to the eval's phrasing, one patch per failure read, fetching the reference solution from a public repo.
 - After two or three rounds without progress, or earlier if no single fix could beat the noise, stop editing and sort every remaining train failure by cause. This exposes ambiguous cases, grader bugs, harness errors and run-to-run variance. Feed only genuine failures into later rounds, and add repetitions or cases if noise is what limits you.
 - End on the version with the best test score for your goal, compare it with the baseline using confidence intervals, and do not merge a gain that sits inside the noise.
 
 ## Numbers worth knowing
 - About 95%: the baseline score at which build-eval warns about headroom and suggests a cost or latency goal (claude-api skill, as described on 2026-09-28).
 - Two or three rounds without progress: stop patching and sort failures by cause.
-- Cost example (2026-09-28; 44 support tickets, 30 searched and 14 held out): the Opus 4.8 baseline at its default high effort scored 74.4% decision accuracy at 4.6¢ per ticket. After the prompt audit, Opus 5.5 at low effort reached 87.8% at 1.9¢, Sonnet 5 at low effort 88.9% at about 1¢, and a better prompt took Sonnet 5 to 98.9% at about 1¢. Those are search-set scores; on the 14 tickets kept out of the search, the final setup scored 90.5% against 78.6% for the original, at about a fifth of the cost. Part of the Opus 5.5 step's saving came from that model's lower per-token prices (see [models-and-cost.md](models-and-cost.md)).
-
+- Cost example (2026-09-28; 44 support tickets, 30 searched and 14 held out): the Opus 4.8 baseline at its default high effort scored 74.4% decision accuracy at 4.6¢ per ticket. After the prompt audit, Opus 5.5 at low effort reached 87.8% at 1.9¢, Sonnet 5 at low effort 88.9% at about 1¢, and a better prompt took Sonnet 5 to 98.9% at about 1¢. Those are search-set scores; on the 14 tickets kept out of the search, the final setup scored 90.5% against 78.6% for the original, at about a fifth of the cost.
 ## Pitfalls
-- Trusting a grader nobody spot-checked, or letting the model under test act as its own judge.
+- Trusting an unchecked grader, or letting the model under test judge itself.
 - Counting a gain seen only on train, or spending rounds on edits too small to measure.
-- Editing the prompt or skill yet again when a task never improves after the obvious content gaps are closed; inspect the task and its grader instead. In the post, one grader contradicted its own task text and another contradicted the docs.
-- Assuming the model uses whatever a skill contains. Sorting failures in the post's skill example showed the current API shapes were already in the skill, yet Claude kept writing older ones from its training. The fix was an early table in the skill mapping remembered forms to current ones, plus moving warnings above the examples they qualify.
+- Editing the prompt yet again when a task never improves; inspect the task and its grader (in the post one grader contradicted its task text, another the docs).
+- Assuming the model uses what a skill contains: Claude kept writing older API shapes despite current ones in the skill, until an early table mapped remembered forms to current ones and warnings moved above the examples they qualify.
 
 ## See also
-- [models-and-cost.md](models-and-cost.md) for choosing a model and effort tier, and current per-token prices, when the goal is cost.
-- [effort.md](effort.md), since more effort should raise scores on a healthy eval.
-- [skills.md](skills.md) for skill descriptions, a cheap surface whose effect shows directly in the trigger rate.
-- [prompt-caching.md](prompt-caching.md), one of the cost drivers to check.
-- [performance.md](performance.md) for the same discipline (validate the measure, change one thing, lock in the gain) applied to app speed.
+- [models-and-cost.md](models-and-cost.md), [effort.md](effort.md), [skills.md](skills.md), [prompt-caching.md](prompt-caching.md), [performance.md](performance.md).
 - If your agent has the built-in `claude-api` skill (commands as named on 2026-09-28), `/claude-api build-eval` creates the eval in your repository and stops for you to approve the inputs and the grader (example traces you provide help steer it), and `/claude-api hillclimb` climbs against that eval, keeping a held-out split to catch overfitting. The post says to run `claude update` first because the skill is bundled with Claude Code; its source is in [anthropics/skills](https://github.com/anthropics/skills/tree/main/skills/claude-api).

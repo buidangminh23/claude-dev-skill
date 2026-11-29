@@ -53,4 +53,4 @@ Sources: [How the Claude Code team thinks about verification](https://claude.dev
 - Unit tests alone; changes editing their own gate; enforce mode with no observe period; one blended eval score.
 
 ## See also
-- [code-review.md](code-review.md), [evals.md](evals.md), [long-runs.md](long-runs.md), [skills.md](skills.md)
+- [post-pr-follow-up.md](post-pr-follow-up.md), [code-review.md](code-review.md), [evals.md](evals.md), [long-runs.md](long-runs.md), [skills.md](skills.md)

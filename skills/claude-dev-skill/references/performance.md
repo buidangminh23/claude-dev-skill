@@ -58,25 +58,18 @@ Let threads keep going past their first request, and let Claude open new threads
 
 ### Divide the work: Claude executes, people steer
 - Claude did the execution: locating bottlenecks, building benchmarks and telemetry, opening PRs, watching every deploy, reading field data and retiring flags. About one PR in three added telemetry or guardrails.
-- People kept three decisions: what the goals were, which tradeoffs to accept, and whether each change merged (every one needed approval). They also contributed ideas Claude then built out: asking whether instruction counts could replace wall-clock timing, going straight to the Layout Instability API, and pushing the frame rig from 60 to 120 Hz. Steering took three forms:
+- People kept three decisions: what the goals were, which tradeoffs to accept, and whether each change merged (every one needed approval). They also supplied ideas Claude built out, such as instruction counts instead of wall-clock timing. Steering took three forms:
   - Ambition: Claude's default caution shows up as findings filed as tickets, hedged feasibility calls and padded estimates. With guardrails in place, tell it to act now, and remind it that a met target is not the end.
   - Taste: every thread needs one named person in charge. Claude brings that person before/after screenshots or recordings of anything users would perceive (should a table fill cell by cell or wait for complete rows?), and they make the call.
   - Direction: decide order and user impact, merge threads that collide, close threads at diminishing returns, and turn down complexity the gain does not justify (a 900-line PR was declined because 2 ms per send was not worth maintaining a build plugin).
 
 ## Numbers worth knowing
 - Result (p75 of real users, 2026-08-13 vs 2026-08-27): about 3x faster, a 3.1x geometric mean over 13 measurements. A fresh claude.ai load became typeable in 0.55 s instead of 3.1 s. Over 3,000 merged changes caused no rollback and no incident that reached customers.
-- Other p75 results: starting a Claude Code session 0.8 s to 0.3 s; loading a Cowork cloud session 2.6 s to 0.73 s.
 - Proxy proof: on two hot paths, 48% and 31% fewer instructions (Valgrind, `node --predictable`) gave 78% and 44% less wall-clock time (same benchmark, plain node, JIT warmed up).
 
 ## Pitfalls
-- Climbing a proxy nobody has shown to track wall-clock time.
-- Gating CI on milliseconds, which are too noisy for a gate.
-- Trusting an aggregate score such as CLS when people can see the problem.
-- Treating the first targets as the finish line; in the post, 12 of 13 were met by day three.
-- Letting Claude's default caution set the scope when guardrails could absorb more risk.
+- Climbing an unvalidated proxy; gating CI on noisy milliseconds; trusting an aggregate score such as CLS when people can see the problem.
+- Treating first targets as the finish line (12 of 13 were met by day three) or letting Claude's default caution set scope.
 
 ## See also
-- [evals.md](evals.md) for the same habit applied to LLM quality: validate the measure, change one thing, keep it only if it holds.
-- [long-runs.md](long-runs.md) for briefing and steering long unattended runs.
-- If your agent has the built-in `loop` skill, it can run the recurring part, such as a nightly regression watch; it does not teach benchmark design.
-- If your agent has the built-in `run` skill, it can drive the app to capture before-and-after screenshots for the owner; it does not measure performance.
+- [evals.md](evals.md), [long-runs.md](long-runs.md); built-in `loop` skill for recurring watches, `run` skill for before-and-after screenshots.

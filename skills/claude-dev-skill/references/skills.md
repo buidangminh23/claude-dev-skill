@@ -62,19 +62,9 @@ Sources: [Lessons from building Claude Code: How we use skills](https://claude.d
 - About one engineer-week: what the post says can be worth spending just to make verification skills excellent (2026-06-03).
 
 ## Pitfalls
-- Treating a skill as a lone markdown file, without the scripts, data and templates that make it dependable.
-- Restating defaults: context spent, behavior unchanged.
-- One skill trying to cover several categories, which confuses the agent.
-- A description written as a feature summary ("a comprehensive tool for ...") that never tells the model when to fire.
-- Step-by-step recipes in a reusable skill, such as a six-step list of git commands for a cherry-pick where three sentences on the target, the conflict policy and what to report on failure would do.
-- Guard hooks that are always on.
-- Checking every skill into every repo as the team grows.
-- Expecting skills to declare dependencies on each other.
+- A lone markdown file without scripts, data and templates; restated defaults; one skill spanning several categories; a feature-summary description that never says when to fire.
+- Step-by-step recipes where three sentences on target, conflict policy and failure report would do; always-on guard hooks; every skill in every repo; expecting skills to declare dependencies.
 
 ## See also
-- [context-engineering.md](context-engineering.md): where skills sit next to CLAUDE.md, memory and references.
-- [tool-design.md](tool-design.md): progressive disclosure and the AskUserQuestion tool from the tool designer's side.
-- The post points to the [skills documentation](https://code.claude.com/docs/en/skills) and to example skills in [anthropics/skills](https://github.com/anthropics/skills).
-- If your agent has the built-in `skill-creator` skill, use it for the mechanics: folder layout, progressive disclosure, and testing whether the description triggers.
-- If your agent has the built-in `claude-api` skill, its prompt-audit material flags common skill problems such as a verbose SKILL.md and over-prescribed steps.
-- If your agent has the built-in `update-config` skill, it can add the settings-level PreToolUse hook that logs skill usage.
+- [context-engineering.md](context-engineering.md), [tool-design.md](tool-design.md), the [skills documentation](https://code.claude.com/docs/en/skills) and [anthropics/skills](https://github.com/anthropics/skills).
+- Built-in `skill-creator` covers mechanics and trigger testing; `claude-api` prompt-audit flags verbose skills; `update-config` can add the usage-logging PreToolUse hook.

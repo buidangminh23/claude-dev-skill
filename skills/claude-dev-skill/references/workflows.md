@@ -55,26 +55,15 @@ Sources: [A harness for every task: dynamic workflows in Claude Code](https://cl
 - Write a detailed prompt that names the patterns you want; the post says detailed prompting gives the best workflows.
 - For workflows you will repeat (triage, research, verification), add `/loop` so they rerun on a schedule and `/goal` so they have a hard finish line.
 - State a token budget in the prompt, for example "use 10k tokens", to cap what the run spends.
-- To reuse a run, save it from the workflow panel with the `s` key, then check it into `~/.claude/workflows` or ship the `.js` file in a skill folder referenced from `SKILL.md`. Tell Claude to treat a shipped workflow as a template to adapt, not a script to replay verbatim. (Key, folder and budget wording are Claude Code UI details as of 2026-06-02.)
-
-## Numbers worth knowing
-- Token scale from a panel screenshot in the post (2026-06-02): `review-changes` ran 14 agents, 482k tokens, 6m 12s; `deep-research` ran 22 agents, 1.1M tokens, 11m 3s.
-- 1,000+ rows: the post's example of a list too large to rank in a single prompt.
+- To reuse a run, save it from the workflow panel with the `s` key, then check it into `~/.claude/workflows` or ship the `.js` file in a skill folder referenced from `SKILL.md`. Tell Claude to treat a shipped workflow as a template to adapt, not a script to replay verbatim.
+## Scale (2026-06-02)
+- Post panel: `review-changes` ran 14 agents, 482k tokens, 6m 12s; `deep-research` ran 22 agents, 1.1M tokens, 11m 3s.
 
 ## Pitfalls
-- Spending a workflow on a routine edit that one session would finish.
-- Letting the agent that produced a result also judge it.
-- Hard-coding how many passes open-ended work gets, instead of looping to a stop condition.
-- Scoring a huge list inside one context instead of comparing pairs.
-- Giving agents that read untrusted text the power to act.
-- Many parallel agents all running heavy commands and exhausting the machine.
-- Rule checks with no skeptic pass, which leave too many false positives.
-- Shipping a saved workflow in a skill as a fixed script rather than a template.
+- A workflow for a routine edit; the producing agent also judging; fixed pass counts for open-ended work; agents reading untrusted text that can also act; parallel heavy commands exhausting the machine; no skeptic pass on rule checks.
 
 ## See also
 - [models-and-cost.md](models-and-cost.md) for choosing the model each agent runs on, and [effort.md](effort.md) for effort levels.
 - [long-runs.md](long-runs.md) for briefing and steering long runs; [evals.md](evals.md) for eval design beyond a quick worktree comparison; [skills.md](skills.md) for packaging a workflow template inside a skill.
 - Claude Code docs linked from the post: [workflows](https://code.claude.com/docs/en/workflows), [subagents](https://code.claude.com/docs/en/sub-agents).
-- If your agent has the built-in `workflow-authoring` skill, load it for the script API and authoring details; this note covers when a workflow pays and which patterns fit.
-- If your agent has the built-in `deep-research` skill, it already implements the research recipe; if it has the built-in `loop` skill, use it for the recurring runs.
-- If your agent has the built-in `code-review` skill, its `ultra` level already runs a multi-agent review.
+- Built-in skills: `workflow-authoring` (script API), `deep-research` (the research recipe), `loop` (recurring runs), `code-review` (its `ultra` level is a multi-agent review).

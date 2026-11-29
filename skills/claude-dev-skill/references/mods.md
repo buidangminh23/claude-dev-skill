@@ -76,21 +76,13 @@ Sources: [Getting started with Claude Code mods](https://claude.dev/blog/getting
 ## Numbers worth knowing
 - 2.1.287: the minimum Claude Code version for mods, which are on by default from that release (as of 2026-10-01).
 - 10 seconds: what a hook may spend per dispatch on its own work; waits inside `$` calls are excluded.
-- Never assume a pane will dock; draw inline when it cannot.
 
 ## Pitfalls
-- Module-level variables, which every save resets; use `$.state`.
-- A state key missing from the type contract, which fails validation.
-- Reading props from `e` instead of `e.props`, sizing to the terminal width instead of `bodyColumns`, or keeping the band when there is nothing to draw.
-- A wait loop that never checks `next.signal`, so Esc cannot cancel it.
-- Treating a command-text guard as a security boundary.
-- Losing a Claude-built mod when its session folder is cleaned up.
-- Trusting identifiers from the post or this note over the generated types on a newer build.
-- Installing a mod nobody has read, from an unknown publisher, or without the user's go-ahead.
+- Module-level variables (every save resets them; use `$.state`); a state key missing from the type contract; props read from `e` instead of `e.props`; sizing to terminal width instead of `bodyColumns`; a band kept with nothing to draw.
+- A wait loop that ignores `next.signal`; a command-text guard treated as a security boundary; a Claude-built mod lost when its session folder is cleaned up.
+- Trusting identifiers here over generated types on a newer build; installing an unread mod, from an unknown publisher, or without the user's go-ahead.
 
 ## See also
 - [mods-catalog.md](mods-catalog.md): the generated list of mods currently listed on claude.dev.
-- [skills.md](skills.md) for skills, one of the existing customization layers.
-- [tool-design.md](tool-design.md) for designing a tool the model will call, if your mod registers one.
-- If your agent has the built-in `plugin-authoring` skill, load it before writing or debugging a mod; the post itself leaves the how to Claude Code's built-in mod-writing guide.
-- If your agent has the built-in `update-config` skill, use it for settings hooks and permission rules, the mechanism the post recommends for hard blocks.
+- [skills.md](skills.md), [tool-design.md](tool-design.md) (if your mod registers a tool).
+- Built-in `plugin-authoring` skill: load it before writing or debugging a mod. Built-in `update-config`: settings hooks and permission rules, the post's route for hard blocks.
