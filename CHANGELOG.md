@@ -2,6 +2,31 @@
 
 Releases made by the update workflow list the claude.dev posts and mods that changed since the previous release.
 
+## [0.1.24] - 2026-11-29
+
+### New posts on claude.dev
+
+- 2026-11-24 [A practical guide to shipping with Claude Code](https://claude.dev/blog/the-work-after-you-open-a-pr/)
+
+### Notes rewritten
+
+- `SKILL.md`
+- `references/agent-automations.md`
+- `references/chaos-loop.md`
+- `references/cloud-sessions.md`
+- `references/code-review.md`
+- `references/context-engineering.md`
+- `references/evals.md`
+- `references/model-selection.md`
+- `references/models-and-cost.md`
+- `references/mods.md`
+- `references/performance.md`
+- `references/post-pr-follow-up.md`
+- `references/skills.md`
+- `references/tool-design.md`
+- `references/verification.md`
+- `references/workflows.md`
+
 ## [0.1.23] - 2026-11-24
 
 ### Updated posts on claude.dev
