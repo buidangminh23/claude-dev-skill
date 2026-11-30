@@ -2,6 +2,12 @@
 
 Releases made by the update workflow list the claude.dev posts and mods that changed since the previous release.
 
+## [0.1.25] - 2026-11-30
+
+### Notes rewritten
+
+- `references/code-review.md`
+
 ## [0.1.24] - 2026-11-29
 
 ### New posts on claude.dev
