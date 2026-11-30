@@ -118,7 +118,7 @@
       "date": "2026-10-15",
       "title": "How the Claude Code team does code review",
       "sha256": "2fd5c1ced11eb4fce66c80d74a3c195219d6cf31eeb140eebd7d4dab37eb7eb9",
-      "distilled": "a322aa7632a44e82af40bf467cd89912eb870ea646bb5df7b4d51c80d8dd8577"
+      "distilled": "2fd5c1ced11eb4fce66c80d74a3c195219d6cf31eeb140eebd7d4dab37eb7eb9"
     },
     "spending-your-effort": {
       "date": "2026-09-25",
@@ -154,7 +154,7 @@
       "date": "2026-11-09",
       "title": "Which Claude model should you build with? Fable, Opus, Sonnet, or Haiku",
       "sha256": "e054c95cddc54fa97b3acd4655e64f60df1a723a892d1c9b73c17fbb8b35d022",
-      "distilled": "ac05ccfac6da7443d646c4d4569441fb26afbb3a55cda0a817c2c0e718fc0ac2"
+      "distilled": "e054c95cddc54fa97b3acd4655e64f60df1a723a892d1c9b73c17fbb8b35d022"
     }
   },
   "etags": {
