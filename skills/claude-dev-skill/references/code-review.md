@@ -30,7 +30,8 @@ Sources: [How the Claude Code team does code review](https://claude.dev/blog/sol
 7. **Fast detection and rollback.** Flags switch off without deploying, an on-call rotates weekly, and incident reviews ask which earlier layer ought to have caught it. Spotting a bad merge still depends on people; circuit breakers that tighten approvals as reverts climb do not exist yet.
 
 ### Make AI findings trustworthy
-- Run several agents looking for bugs in parallel, then have a separate group vote on each finding; post it only if enough agree it is real. Drop findings that are purely style, diagnostics or cleanup.- Present findings as inline comments sorted by severity and tagged Important, Nit or Pre-existing, so an old bug is not blamed on the author.
+- Run several agents looking for bugs in parallel, then have a separate group vote on each finding; post it only if enough agree it is real. Drop findings that are purely style, diagnostics or cleanup.
+- Present findings as inline comments sorted by severity and tagged Important, Nit or Pre-existing, so an old bug is not blamed on the author.
 - Require every finding to be answered: fix it, or resolve the thread with a reason. An agent can pick up fixes overnight.
 - When the reviewer keeps flagging the same thing, fix the source: the skill, a lint rule, or an instruction file.
   - `CLAUDE.md`: stack, conventions, goals and non-goals. Every review loads it, so keep it short and link out. The reviewer also flags code that breaks it and edits that leave it stale.
