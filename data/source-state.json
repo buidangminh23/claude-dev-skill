@@ -82,7 +82,7 @@
       "date": "2026-11-16",
       "title": "How the Claude Code team thinks about verification",
       "sha256": "bf95a9d788b83c1c53f91a2e656d4bb758c37c6da7c28e7ba39ceae464d4e2c3",
-      "distilled": "42ae3c0ad7b651d1e497fec5c67242011bea0aa26a58e7730cf2dc94d99c3bd4"
+      "distilled": "bf95a9d788b83c1c53f91a2e656d4bb758c37c6da7c28e7ba39ceae464d4e2c3"
     },
     "how-we-made-claude-ai-faster": {
       "date": "2026-09-23",
@@ -106,7 +106,7 @@
       "date": "2026-11-09",
       "title": "Safely scaling multi-agent teams with Claude Fable 5.2",
       "sha256": "07b305708f4571d6d8afa4ee7ffb8c9f9062961c660d064a654735d3603e30e5",
-      "distilled": "98ae43b0556a97220d72a40991dd88101a952a1e2da44fcfa8c15bc42ab3f03d"
+      "distilled": "07b305708f4571d6d8afa4ee7ffb8c9f9062961c660d064a654735d3603e30e5"
     },
     "seeing-like-an-agent": {
       "date": "2026-04-10",
@@ -118,7 +118,7 @@
       "date": "2026-10-15",
       "title": "How the Claude Code team does code review",
       "sha256": "491c64d5ee619c62c7650d56cd0ceadefcf16d010ebfae48f94ff54d57cd3b59",
-      "distilled": "2fd5c1ced11eb4fce66c80d74a3c195219d6cf31eeb140eebd7d4dab37eb7eb9"
+      "distilled": "491c64d5ee619c62c7650d56cd0ceadefcf16d010ebfae48f94ff54d57cd3b59"
     },
     "spending-your-effort": {
       "date": "2026-09-25",
