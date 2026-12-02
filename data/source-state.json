@@ -33,7 +33,7 @@
     "a-harness-for-every-task-dynamic-workflows-in-claude-code": {
       "date": "2026-06-02",
       "title": "A harness for every task: dynamic workflows in Claude Code",
-      "sha256": "a5dd0335ce676225f9727f85003a8373527d47624b82fc4c6a7259667daae580",
+      "sha256": "3c3d423a42b472624b8d98dbee7370c284f8b3edf5cebc7b8b041e458009e490",
       "distilled": "a5dd0335ce676225f9727f85003a8373527d47624b82fc4c6a7259667daae580"
     },
     "automating-eval-design-and-hillclimbing": {
@@ -63,7 +63,7 @@
     "claude-code-in-the-cloud": {
       "date": "2026-10-06",
       "title": "Claude Code in the cloud: a field guide to cloud sessions",
-      "sha256": "bdbfd79d1ee4035eb45368373a405b854237e044a0e19a8e3f638a3b35366e32",
+      "sha256": "3020214b3dc29b97773f8698fec587a9d9919bd5088a889eee0a3f5c5a6bbe9c",
       "distilled": "bdbfd79d1ee4035eb45368373a405b854237e044a0e19a8e3f638a3b35366e32"
     },
     "getting-started-with-claude-code-mods": {
@@ -81,7 +81,7 @@
     "how-the-claude-code-team-thinks-about-verification": {
       "date": "2026-11-16",
       "title": "How the Claude Code team thinks about verification",
-      "sha256": "42ae3c0ad7b651d1e497fec5c67242011bea0aa26a58e7730cf2dc94d99c3bd4",
+      "sha256": "bf95a9d788b83c1c53f91a2e656d4bb758c37c6da7c28e7ba39ceae464d4e2c3",
       "distilled": "42ae3c0ad7b651d1e497fec5c67242011bea0aa26a58e7730cf2dc94d99c3bd4"
     },
     "how-we-made-claude-ai-faster": {
@@ -105,7 +105,7 @@
     "safely-scaling-multi-agent-teams-with-fable-5-2": {
       "date": "2026-11-09",
       "title": "Safely scaling multi-agent teams with Claude Fable 5.2",
-      "sha256": "98ae43b0556a97220d72a40991dd88101a952a1e2da44fcfa8c15bc42ab3f03d",
+      "sha256": "07b305708f4571d6d8afa4ee7ffb8c9f9062961c660d064a654735d3603e30e5",
       "distilled": "98ae43b0556a97220d72a40991dd88101a952a1e2da44fcfa8c15bc42ab3f03d"
     },
     "seeing-like-an-agent": {
@@ -117,7 +117,7 @@
     "solving-code-review-at-anthropic": {
       "date": "2026-10-15",
       "title": "How the Claude Code team does code review",
-      "sha256": "2fd5c1ced11eb4fce66c80d74a3c195219d6cf31eeb140eebd7d4dab37eb7eb9",
+      "sha256": "491c64d5ee619c62c7650d56cd0ceadefcf16d010ebfae48f94ff54d57cd3b59",
       "distilled": "2fd5c1ced11eb4fce66c80d74a3c195219d6cf31eeb140eebd7d4dab37eb7eb9"
     },
     "spending-your-effort": {
@@ -158,23 +158,23 @@
     }
   },
   "etags": {
-    "page:mods": "W/\"de0ba75fa67cf8c8690d402961f8b21e\"",
-    "page:terms": "W/\"5bd60cbd773d24739ed327ff714fd33b\"",
-    "post:a-harness-for-every-task-dynamic-workflows-in-claude-code": "W/\"9195fc62ee6b6a34699c59412950db00\"",
+    "page:mods": "W/\"5713ce3aa153e6a074116e7f76094e03\"",
+    "page:terms": "W/\"f872446a687658ff1a94aad241a90bcb\"",
+    "post:a-harness-for-every-task-dynamic-workflows-in-claude-code": "W/\"df0539e964a17842cae8fc6afd80a8a3\"",
     "post:automating-eval-design-and-hillclimbing": "W/\"3ba09f307851d9527f8a17f347566519\"",
     "post:building-effective-agent-automations": "W/\"1c33da53e0bf31f8ae95bfa4595cc77b\"",
     "post:building-with-claude-sonnet-5-5": "W/\"bdc26efaae6f8cca39fba20934c7b4e8\"",
     "post:chaos-loop-claude-docs-launch": "W/\"466117c10f0c9d3737522f7023cdc18d\"",
-    "post:claude-code-in-the-cloud": "W/\"e75db879c3b0c453968d13bf3aeea1a3\"",
+    "post:claude-code-in-the-cloud": "W/\"af7238bd48e292141a4fd6bf4236dcb5\"",
     "post:getting-started-with-claude-code-mods": "W/\"eda363e2df0b43c133f0fe17b939bee9\"",
     "post:getting-the-most-out-of-opus-5-5": "W/\"84541df29801b91e3dc10962b7de70b5\"",
-    "post:how-the-claude-code-team-thinks-about-verification": "W/\"2ca64263e5bbd0cad0f667b513ec3f7f\"",
+    "post:how-the-claude-code-team-thinks-about-verification": "W/\"6f5359de29019c3cfd26177939a9962f\"",
     "post:how-we-made-claude-ai-faster": "W/\"83af2e5a849eb28f87148bfbd4441af7\"",
     "post:lessons-from-building-claude-code-how-we-use-skills": "W/\"ea236dcac08cd9aa73c4368d7e9ee241\"",
     "post:lessons-from-building-claude-code-prompt-caching-is-everything": "W/\"16d254d78f864cb35860130762179f1b\"",
-    "post:safely-scaling-multi-agent-teams-with-fable-5-2": "W/\"0c7b6316733edbc37f9ed5c538c1b7a7\"",
+    "post:safely-scaling-multi-agent-teams-with-fable-5-2": "W/\"aab734043b6f99f7965d83789b3ac2a7\"",
     "post:seeing-like-an-agent": "W/\"ffcea5274b4fa6276e19d5f531de77fd\"",
-    "post:solving-code-review-at-anthropic": "W/\"87d2f8ded9da11e592ae2f50d190b5c1\"",
+    "post:solving-code-review-at-anthropic": "W/\"f5259cc25a7786225be4759036ddbb07\"",
     "post:spending-your-effort": "W/\"cf514f637506da81e28d7be46ee4c9ed\"",
     "post:the-new-rules-of-context-engineering-for-claude-5-generation-models": "W/\"f0ad2bd79d0fc73b8b3f30da146f19ed\"",
     "post:the-work-after-you-open-a-pr": "W/\"092eabdfba5288d380da33b8327be64b\"",
