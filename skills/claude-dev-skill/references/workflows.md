@@ -56,6 +56,7 @@ Sources: [A harness for every task: dynamic workflows in Claude Code](https://cl
 - For workflows you will repeat (triage, research, verification), add `/loop` so they rerun on a schedule and `/goal` so they have a hard finish line.
 - State a token budget in the prompt, for example "use 10k tokens", to cap what the run spends.
 - To reuse a run, save it from the workflow panel with the `s` key, then check it into `~/.claude/workflows` or ship the `.js` file in a skill folder referenced from `SKILL.md`. Tell Claude to treat a shipped workflow as a template to adapt, not a script to replay verbatim.
+
 ## Scale (2026-06-02)
 - Post panel: `review-changes` ran 14 agents, 482k tokens, 6m 12s; `deep-research` ran 22 agents, 1.1M tokens, 11m 3s.
 
