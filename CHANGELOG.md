@@ -2,6 +2,16 @@
 
 Releases made by the update workflow list the claude.dev posts and mods that changed since the previous release.
 
+## [0.1.28] - 2026-12-04
+
+### Updated posts on claude.dev
+
+- [Getting started with Claude Code mods](https://claude.dev/blog/getting-started-with-claude-code-mods/)
+
+### Notes rewritten
+
+- `references/mods.md`
+
 ## [0.1.27] - 2026-12-04
 
 ### Notes rewritten
