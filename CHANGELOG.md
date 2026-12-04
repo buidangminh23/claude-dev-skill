@@ -2,6 +2,13 @@
 
 Releases made by the update workflow list the claude.dev posts and mods that changed since the previous release.
 
+## [0.1.27] - 2026-12-04
+
+### Notes rewritten
+
+- `references/cloud-sessions.md`
+- `references/workflows.md`
+
 ## [0.1.26] - 2026-12-02
 
 ### Updated posts on claude.dev
