@@ -33,7 +33,7 @@ Sources: [Getting started with Claude Code mods](https://claude.dev/blog/getting
   - answer: skip `next` and return your own result, such as `{ deny: "…" }`, to refuse a tool call or serve a command or tool directly.
 - Pick events by need: `tool.call` (matcher `{ tool: "Bash" }`), `prompt.submit`, `turn.start`, `turn.complete`, `session.start`, `command.run`, and `ui.render` (matcher `{ component: "AbovePrompt" }`).
 - Reach the outside world only through `$`: the module runs in a sandbox without a DOM or Node APIs.
-- Worked examples live under `mods/` in [anthropics/claude-code](https://github.com/anthropics/claude-code).
+- Worked examples live under `mods/` in [anthropics/claude-code](https://github.com/anthropics/claude-code). Full sample mods are in [anthropics/claude-code-playground](https://github.com/anthropics/claude-code-playground/tree/main/claude-code/mods).
 
 ### Draw on the surfaces
 - Draw in the terminal or in the Code tab of the desktop app: the `AbovePrompt` band (Claude Code leaves it empty, so it is a safe first target), a `Pane` docked next to the transcript, a status line via `$.ui.status`, or a toast via `$.ui.toast`.
@@ -69,8 +69,8 @@ Sources: [Getting started with Claude Code mods](https://claude.dev/blog/getting
 
 ### Share and install with consent
 - Distribute it like any plugin: a folder or GitHub repo holding `.claude-plugin/marketplace.json` is a marketplace, and a normal push publishes updates.
-- Install from a shell with `claude plugin marketplace add <path-or-repo>` then `claude plugin install <name>@<marketplace> --scope user`, or inside a session with `/plugin marketplace add`, `/plugin install` and `/reload-plugins`. If the mod still does not appear, restarting Claude Code is the fallback.
-- Never install a mod on the user's behalf without asking. A mod is code from its publisher, not Anthropic, and it executes on the user's machine with all the access Claude Code itself has. The post tells people to review the repository before installing and to stick to publishers they trust; installation happens only when the user runs the command.
+- Install from a shell with `claude plugin marketplace add <path-or-repo>` then `claude plugin install <name>@<marketplace> --scope user`, or inside a session with `/plugin marketplace add`, `/plugin install` and `/reload-plugins`. If the mod is missing, restart Claude Code.
+- Never install a mod on the user's behalf without asking. A mod is code from its publisher, not Anthropic, and it executes on the user's machine with all the access Claude Code itself has. Advise reviewing the repository first and trusting only known publishers; the user runs the install command.
 - Plugins that include mods can be listed in the Claude directory; the post links its submission page on claude.ai.
 
 ## Numbers worth knowing
@@ -80,7 +80,7 @@ Sources: [Getting started with Claude Code mods](https://claude.dev/blog/getting
 ## Pitfalls
 - Module-level variables (every save resets them; use `$.state`); a state key missing from the type contract; props read from `e` instead of `e.props`; sizing to terminal width instead of `bodyColumns`; a band kept with nothing to draw.
 - A wait loop that ignores `next.signal`; a command-text guard treated as a security boundary; a Claude-built mod lost when its session folder is cleaned up.
-- Trusting identifiers here over generated types on a newer build; installing an unread mod, from an unknown publisher, or without the user's go-ahead.
+- Trusting identifiers here over generated types on a newer build; installing an unread or unapproved mod.
 
 ## See also
 - [mods-catalog.md](mods-catalog.md): the generated list of mods currently listed on claude.dev.
