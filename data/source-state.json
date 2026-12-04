@@ -69,7 +69,7 @@
     "getting-started-with-claude-code-mods": {
       "date": "2026-10-01",
       "title": "Getting started with Claude Code mods",
-      "sha256": "4d96b2eceaf1c3912f2667ba09845f20b7d298b0bae169af70ad5113af423a5b",
+      "sha256": "5176abddf153326e0d65615c0232960bede7add4c02f7a1ea1108a2bb79fa004",
       "distilled": "4d96b2eceaf1c3912f2667ba09845f20b7d298b0bae169af70ad5113af423a5b"
     },
     "getting-the-most-out-of-opus-5-5": {
@@ -158,15 +158,15 @@
     }
   },
   "etags": {
-    "page:mods": "W/\"5713ce3aa153e6a074116e7f76094e03\"",
-    "page:terms": "W/\"f872446a687658ff1a94aad241a90bcb\"",
+    "page:mods": "W/\"85f8cd03f0bc7cee3394b6a480eba159\"",
+    "page:terms": "W/\"f04ac7068b7cf6ffa4aa7c13e7c4f6a5\"",
     "post:a-harness-for-every-task-dynamic-workflows-in-claude-code": "W/\"df0539e964a17842cae8fc6afd80a8a3\"",
     "post:automating-eval-design-and-hillclimbing": "W/\"3ba09f307851d9527f8a17f347566519\"",
     "post:building-effective-agent-automations": "W/\"1c33da53e0bf31f8ae95bfa4595cc77b\"",
     "post:building-with-claude-sonnet-5-5": "W/\"bdc26efaae6f8cca39fba20934c7b4e8\"",
     "post:chaos-loop-claude-docs-launch": "W/\"466117c10f0c9d3737522f7023cdc18d\"",
     "post:claude-code-in-the-cloud": "W/\"af7238bd48e292141a4fd6bf4236dcb5\"",
-    "post:getting-started-with-claude-code-mods": "W/\"eda363e2df0b43c133f0fe17b939bee9\"",
+    "post:getting-started-with-claude-code-mods": "W/\"aaa2fcf921685b94bafb91f360c249a4\"",
     "post:getting-the-most-out-of-opus-5-5": "W/\"84541df29801b91e3dc10962b7de70b5\"",
     "post:how-the-claude-code-team-thinks-about-verification": "W/\"6f5359de29019c3cfd26177939a9962f\"",
     "post:how-we-made-claude-ai-faster": "W/\"83af2e5a849eb28f87148bfbd4441af7\"",
