@@ -94,7 +94,7 @@
       "date": "2026-06-03",
       "title": "Lessons from building Claude Code: How we use skills",
       "sha256": "04d3119037b93cfc5b97fa4c6b964fc03dc1031fd70c29582a1312aba38f2a58",
-      "distilled": "c2f50e18448c01ea2d42df9924091b1a5f81a722501cb2565f517e70f14ffd61"
+      "distilled": "04d3119037b93cfc5b97fa4c6b964fc03dc1031fd70c29582a1312aba38f2a58"
     },
     "lessons-from-building-claude-code-prompt-caching-is-everything": {
       "date": "2026-04-30",
@@ -130,7 +130,7 @@
       "date": "2026-07-24",
       "title": "The new rules of context engineering for Claude 5 generation models",
       "sha256": "9e97c836dda47dfb900a163e8ffe4599c8f0abd558f1a1093671c8c8ec72074a",
-      "distilled": "b15350b5ef5c5a39f5544c294b4083c0cdcad114019646cad9b83927f3a0ae8e"
+      "distilled": "9e97c836dda47dfb900a163e8ffe4599c8f0abd558f1a1093671c8c8ec72074a"
     },
     "the-work-after-you-open-a-pr": {
       "date": "2026-11-24",
