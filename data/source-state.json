@@ -93,7 +93,7 @@
     "lessons-from-building-claude-code-how-we-use-skills": {
       "date": "2026-06-03",
       "title": "Lessons from building Claude Code: How we use skills",
-      "sha256": "c2f50e18448c01ea2d42df9924091b1a5f81a722501cb2565f517e70f14ffd61",
+      "sha256": "04d3119037b93cfc5b97fa4c6b964fc03dc1031fd70c29582a1312aba38f2a58",
       "distilled": "c2f50e18448c01ea2d42df9924091b1a5f81a722501cb2565f517e70f14ffd61"
     },
     "lessons-from-building-claude-code-prompt-caching-is-everything": {
@@ -129,7 +129,7 @@
     "the-new-rules-of-context-engineering-for-claude-5-generation-models": {
       "date": "2026-07-24",
       "title": "The new rules of context engineering for Claude 5 generation models",
-      "sha256": "b15350b5ef5c5a39f5544c294b4083c0cdcad114019646cad9b83927f3a0ae8e",
+      "sha256": "9e97c836dda47dfb900a163e8ffe4599c8f0abd558f1a1093671c8c8ec72074a",
       "distilled": "b15350b5ef5c5a39f5544c294b4083c0cdcad114019646cad9b83927f3a0ae8e"
     },
     "the-work-after-you-open-a-pr": {
@@ -158,8 +158,8 @@
     }
   },
   "etags": {
-    "page:mods": "W/\"85f8cd03f0bc7cee3394b6a480eba159\"",
-    "page:terms": "W/\"f04ac7068b7cf6ffa4aa7c13e7c4f6a5\"",
+    "page:mods": "W/\"4cfba708648f468af9d756fee198d0ff\"",
+    "page:terms": "W/\"89fabfa2338b8f0c1c9b5a0bd105dce0\"",
     "post:a-harness-for-every-task-dynamic-workflows-in-claude-code": "W/\"df0539e964a17842cae8fc6afd80a8a3\"",
     "post:automating-eval-design-and-hillclimbing": "W/\"3ba09f307851d9527f8a17f347566519\"",
     "post:building-effective-agent-automations": "W/\"1c33da53e0bf31f8ae95bfa4595cc77b\"",
@@ -170,13 +170,13 @@
     "post:getting-the-most-out-of-opus-5-5": "W/\"84541df29801b91e3dc10962b7de70b5\"",
     "post:how-the-claude-code-team-thinks-about-verification": "W/\"6f5359de29019c3cfd26177939a9962f\"",
     "post:how-we-made-claude-ai-faster": "W/\"83af2e5a849eb28f87148bfbd4441af7\"",
-    "post:lessons-from-building-claude-code-how-we-use-skills": "W/\"ea236dcac08cd9aa73c4368d7e9ee241\"",
+    "post:lessons-from-building-claude-code-how-we-use-skills": "W/\"2b9479a86299815390d9e604a977cf80\"",
     "post:lessons-from-building-claude-code-prompt-caching-is-everything": "W/\"16d254d78f864cb35860130762179f1b\"",
     "post:safely-scaling-multi-agent-teams-with-fable-5-2": "W/\"aab734043b6f99f7965d83789b3ac2a7\"",
     "post:seeing-like-an-agent": "W/\"ffcea5274b4fa6276e19d5f531de77fd\"",
     "post:solving-code-review-at-anthropic": "W/\"f5259cc25a7786225be4759036ddbb07\"",
     "post:spending-your-effort": "W/\"cf514f637506da81e28d7be46ee4c9ed\"",
-    "post:the-new-rules-of-context-engineering-for-claude-5-generation-models": "W/\"f0ad2bd79d0fc73b8b3f30da146f19ed\"",
+    "post:the-new-rules-of-context-engineering-for-claude-5-generation-models": "W/\"64072613347f5819fef8105a1b0e887a\"",
     "post:the-work-after-you-open-a-pr": "W/\"092eabdfba5288d380da33b8327be64b\"",
     "post:using-claude-code-the-unreasonable-effectiveness-of-html": "W/\"586a9c98cf718144ec61583cfb25ce16\"",
     "post:what-a-task-costs-on-opus-5-5": "W/\"3bc88ffcd25a8b0312133550e3bf7027\"",
