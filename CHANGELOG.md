@@ -2,6 +2,13 @@
 
 Releases made by the update workflow list the claude.dev posts and mods that changed since the previous release.
 
+## [0.1.29] - 2026-12-05
+
+### Updated posts on claude.dev
+
+- [The new rules of context engineering for Claude 5 generation models](https://claude.dev/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models/)
+- [Lessons from building Claude Code: How we use skills](https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills/)
+
 ## [0.1.28] - 2026-12-04
 
 ### Updated posts on claude.dev
